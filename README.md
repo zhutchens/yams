@@ -16,9 +16,14 @@ Toy shell implementation with various features including
 
 ## Running the shell
 - Clone
-
-```git clone https://github.com/zhutchens/yams.git```
+```
+git clone https://github.com/zhutchens/yams.git
+```
 - Make
-```make```
+```
+make
+```
 - Run
-```./shell```
+```
+./shell
+```
